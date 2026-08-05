@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Prediction</title>
+</head>
+<body>
+
+<h2>Car Price Prediction</h2>
+
+<form action="/predict" method="post">
+
+    <input type="number" name="year" placeholder="Car Year" required><br><br>
+    <input type="number" name="km" placeholder="Kilometers Driven" required><br><br>
+
+    <input type="number" name="fuel" placeholder="Fuel (0=Petrol, 1=Diesel)" required><br><br>
+    <input type="number" name="seller" placeholder="Seller (0=Dealer, 1=Individual)" required><br><br>
+    <input type="number" name="transmission" placeholder="Transmission (0=Manual, 1=Auto)" required><br><br>
+
+    <button type="submit">Predict Price</button>
+
+</form>
+
+<h3>{{ result }}</h3>
+
+</body>
+</html>
